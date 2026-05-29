@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clicker Game | My Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">GAME 🖱️</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="planning.html">Planning</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="card">
+            <h1>Clicker Mania</h1>
+            <p>How many times can you click in 10 seconds?</p>
+            
+            <h2 id="score-display">Score: 0</h2>
+            <h3 id="timer-display">Time: 10s</h3>
+
+            <button id="click-me" style="padding: 20px 40px; font-size: 24px; border-radius: 50px; cursor: pointer; background: var(--accent); border: none; color: white;">CLICK ME!</button>
+            
+            <br><br>
+            <button id="start-btn" style="background: #4a4a4a; color: white; border: none; padding: 10px 20px; border-radius: 10px; cursor: pointer;">Start New Game</button>
+        </section>
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>

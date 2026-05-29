@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baking Dash | Vritti</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .game-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        canvas {
+            background: #fffafa;
+            border: 6px solid #ffb6c1;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            cursor: none; /* Hide cursor to use the bowl instead */
+            max-width: 100%;
+        }
+        .score-board {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #d81b60;
+            font-weight: bold;
+        }
+        .instructions {
+            margin-bottom: 15px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🎀 VRITTI MEEL 🎀</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="planning.html">About Me</a></li>
+            <li><a href="qualifications.html">Qualifications</a></li>
+        </ul>
+    </nav>
+
+<main class="game-container">
+    <div id="recipe-list" style="background: #fff0f5; padding: 10px; border-radius: 10px; margin-bottom: 10px; font-family: monospace; border: 1px dashed #d81b60;">
+        <span id="target-item">Next Up: 🛍️ Loading...</span>
+    </div>
+    <canvas id="gameCanvas" width="400" height="500"></canvas>
+</main>
+
+
+
+
+
+    <script src="game-logic.js"></script>
+</body>
+</html>
